@@ -1,0 +1,7 @@
+# Optional heavy dependencies for local CLIP image & text embeddings
+# Install inside your virtualenv only when enabling local visual matching:
+#   pip install -r requirements-clip.txt
+open-clip-torch>=2.26.1
+torch>=2.3.0
+torchvision>=0.18.0
+
